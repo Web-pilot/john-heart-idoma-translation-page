@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+header {
+  text-align: center;
+  line-height: 2rem;
+  margin: 1rem 0;
+}
+
+.greeting-btn {
+  width: 50%;
+  margin: 10px auto;
+  background-color: red;
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.greeting-btn::before,
+.greeting-btn::after {
+  content: "";
+  height: 10px;
+  width: 10px;
+  background: white;
+  border-radius: 50%;
+}
+
+.greeting-btn h3 {
+  letter-spacing: 2px;
+}
+
+main {
+  background-color: white;
+  color: black;
+  width: 70%;
+  margin: 1rem auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+main .header {
+  text-align: center;
+}
+
+.header .btn {
+  margin: 0 10px 0;
+}
+.btn {
+  border: none;
+  background: hsl(101, 42%, 88%);
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 17px;
+}
+
+.btn.btn-red {
+  background: red;
+  color: white;
+}
+
+.textarea-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+.textarea-container .left-box,
+.textarea-container .right {
+  width: 50%;
+  margin: 5px;
+}
+
+textarea {
+  height: 150px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 5px;
+  border: 2px solid red;
+  font-size: 17px;
+}
+
+.right textarea {
+  border-color: green;
+  background-color: rgb(225, 248, 225);
+}
+.common-phrase-container {
+  background: rgb(255, 234, 234);
+  padding: 5px;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.common-phrases {
+  display: flex;
+}
+
+.phrase {
+  border: 2px solid #fa4848;
+  border-radius: 10px;
+  padding: 10px;
+  width: 25%;
+  margin: 5px;
+}
+
+footer {
+  width: 70%;
+  margin: 10px auto;
+  text-align: center;
+  line-height: 1.5rem;
+}
+
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 20px;
+  }
+  .greeting-btn {
+    font-size: 12px;
+  }
+  .greeting-btn::before,
+  .greeting-btn::after {
+    height: 7px;
+    width: 7px;
+  }
+  .page-desc {
+    font-size: 15px;
+    padding: 10px;
+    line-height: 20px;
+  }
+  main {
+    width: 80%;
+  }
+  .textarea-container {
+    flex-wrap: wrap;
+  }
+  .textarea-container .left-box,
+  .textarea-container .right {
+    width: 100%;
+  }
+
+  .common-phrases {
+    flex-wrap: wrap;
+  }
+
+  .phrase {
+    width: 100%;
+  }
+
+  footer {
+    font-size: 10px;
+  }
+}
+
